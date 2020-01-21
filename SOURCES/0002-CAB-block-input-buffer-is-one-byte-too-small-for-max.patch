@@ -1,7 +1,7 @@
-From c04c748cc922561d4461b2929cbf1b3c1ccd42a3 Mon Sep 17 00:00:00 2001
+From e31767785bc0922a953bbd1ef6428bf319ba2d2b Mon Sep 17 00:00:00 2001
 From: Stuart Caie <kyzer@cabextract.org.uk>
 Date: Wed, 17 Oct 2018 11:33:35 +0100
-Subject: [PATCH 1/3] CAB block input buffer is one byte too small for maximal
+Subject: [PATCH 2/3] CAB block input buffer is one byte too small for maximal
  Quantum block
 
 (cherry picked from commit 40ef1b4093d77ad3a5cfcee1f5cb6108b3a3bcc2)
@@ -45,5 +45,5 @@ index 59cf95e..25cebcb 100644
  
  struct mscab_decompressor_p {
 -- 
-2.19.0.rc0
+2.22.0
 
