@@ -1,6 +1,6 @@
 Name:           libmspack
 Version:        0.7
-Release:        0.1.alpha%{?dist}.3
+Release:        0.3.alpha%{?dist}.4
 Summary:        Library for CAB and related files compression and decompression
 
 Group:          System Environment/Libraries
@@ -11,10 +11,10 @@ Source0:        https://github.com/kyz/libmspack/archive/v0.7alpha/%{name}-v0.7a
 Patch0:         %{name}-0.4alpha-doc.patch
 
 # Fixes for CVE-2018-18584 CVE-2018-18585
-Patch1:         0001-CAB-block-input-buffer-is-one-byte-too-small-for-max.patch
-Patch2:         0002-Avoid-returning-CHM-file-entries-that-are-blank-beca.patch
-# Fix for CVE-2018-14680
-Patch3:         0003-Fix-off-by-one-bounds-check-on-CHM-PMGI-PMGL-chunk-n.patch
+Patch1:         0001-Avoid-returning-CHM-file-entries-that-are-blank-beca.patch
+Patch2:         0002-CAB-block-input-buffer-is-one-byte-too-small-for-max.patch
+# Fix for CVE-CVE-2019-1010305
+Patch3:         0003-length-checks-when-looking-for-control-files.patch
 
 BuildRequires:  doxygen
 BuildRequires:  gcc
@@ -98,6 +98,14 @@ rm $RPM_BUILD_ROOT%{_bindir}/oabextract
 
 
 %changelog
+* Fri Aug  2 2019 Richard W.M. Jones <rjones@redhat.com> - 0.7-0.2.alpha.4
+- Fix for CVE-2019-1010305
+- Remove "fix" for CVE-2018-14680 as this fix is included in base tar ball.
+  resolves: rhbz#1736745, rhbz#1736743
+
+* Thu Mar 21 2019 Richard W.M. Jones <rjones@redhat.com> - 0.7-0.2.alpha.3
+- Add gating tests resolves: rhbz#1682770
+
 * Mon Dec 10 2018 Richard W.M. Jones <rjones@redhat.com> - 0.7-0.1.alpha.3
 - Fix for CVE-2018-14680
   resolves: rhbz#1610937
