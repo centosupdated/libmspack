@@ -1,7 +1,7 @@
 From 8d40fbabead00847199af114fdc91f3f9a1ab397 Mon Sep 17 00:00:00 2001
 From: Stuart Caie <kyzer@cabextract.org.uk>
 Date: Tue, 6 Feb 2018 23:17:30 +0000
-Subject: [PATCH 3/3] Fix off-by-one error in chmd TOLOWER() fallback
+Subject: [PATCH 3/6] Fix off-by-one error in chmd TOLOWER() fallback
 
 (cherry picked from commit 4fd9ccaa54e1aebde1e4b95fb0163b699fd7bcc8)
 ---
@@ -22,5 +22,5 @@ index b799154..cea9fc2 100644
   * LC_CTYPE=en_GB.utf-8 perl -Mlocale -le 'print map{ord(lc chr).","} 0..255'
   */
 -- 
-2.18.0
+2.22.0
 

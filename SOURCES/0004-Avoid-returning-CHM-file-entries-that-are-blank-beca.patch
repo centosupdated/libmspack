@@ -1,7 +1,7 @@
-From 4116f971376c6456f35c2edc2a0af9fee3656a52 Mon Sep 17 00:00:00 2001
+From 31f7eb6d370d1ca5ec70a6143bf3d6bc2863f254 Mon Sep 17 00:00:00 2001
 From: Stuart Caie <kyzer@cabextract.org.uk>
 Date: Wed, 17 Oct 2018 11:29:03 +0100
-Subject: [PATCH 5/5] Avoid returning CHM file entries that are "blank" because
+Subject: [PATCH 4/6] Avoid returning CHM file entries that are "blank" because
  they have embedded null bytes
 
 (cherry picked from commit 8759da8db6ec9e866cb8eb143313f397f925bb4f)
@@ -32,5 +32,5 @@ index cea9fc2..beaccb7 100644
         * offset 0 with length 0. We want to keep empty files, but not
         * directory names, which end with a "/" */
 -- 
-2.19.0.rc0
+2.22.0
 
